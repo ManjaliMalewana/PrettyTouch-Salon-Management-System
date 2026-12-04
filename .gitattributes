@@ -1,0 +1,6 @@
+src/main/webapp/css/bootstrap/** linguist-vendored=true
+src/main/webapp/css/fontawesome/** linguist-vendored=true
+src/main/webapp/css/DataTables/** linguist-vendored=true
+**/*.min.js linguist-vendored=true
+**/*.min.css linguist-vendored=true
+**/*.map linguist-generated=true

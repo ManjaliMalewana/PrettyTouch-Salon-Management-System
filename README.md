@@ -1,421 +1,153 @@
+<div align="center">
 
+# 🌸 PrettyTouch
 
-\# 🌸 PrettyTouch — Salon Management System
+### Salon Management System
 
+**A modern beauty and wellness web application built with Java.**
 
+![Java](https://img.shields.io/badge/Java-21-B07219?style=flat-square)
+![Jakarta](https://img.shields.io/badge/Jakarta-Servlets-5764C6?style=flat-square)
+![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=flat-square)
+![Tomcat](https://img.shields.io/badge/Tomcat-10.1-F8DC75?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Academic%20Demo-A65D75?style=flat-square)
 
-> A modern beauty and wellness management web application built using Java and Jakarta EE technologies.
+[Overview](#overview) · [Features](#features) · [Screenshots](#screenshots) · [Getting Started](#getting-started)
 
+</div>
 
+![PrettyTouch homepage](screenshots/homepage.png)
 
-\## 📖 Project Overview
+## Overview
 
+PrettyTouch simplifies salon appointment booking and service management through a customer-facing website and an administrator interface. Originally developed as an Object-Oriented Programming group project at SLIIT, it was subsequently revisited and modernized for my portfolio.
 
+## Features
 
-PrettyTouch is a web-based salon management system designed to simplify salon operations and improve the customer experience.
+| Customer | Administrator |
+| --- | --- |
+| Registration and login | Administrator login |
+| Browse services and special offers | Manage services and offers |
+| Book and view appointments | View and manage customer appointments |
+| Edit notes and cancel appointments | Search and filter appointments |
+| Ratings and feedback | Appointment report export options |
 
+## My Portfolio Enhancements
 
+- Redesigned the interface with a luxury salon aesthetic, custom imagery, slideshows and scroll animations.
+- Improved service cards, special offers, navigation, footer and branding.
+- Troubleshot authentication and application deployment.
+- Externalized the data directory configuration and prepared fictional sample records.
+- Built the application with Maven and tested it using an isolated Apache Tomcat instance.
+- Verified the customer booking workflow, CSV persistence and administrator appointment viewing.
 
-Originally developed as a university Object-Oriented Programming (OOP) group project at SLIIT, the application was later revisited and enhanced as a personal portfolio project.
+## Technology Stack
 
+| Layer | Technologies |
+| --- | --- |
+| Backend | Java 21, Jakarta Servlets |
+| Frontend | JSP, HTML, CSS, JavaScript, Bootstrap, AJAX |
+| Data storage | CSV, OpenCSV |
+| Build and runtime | Maven Wrapper, Apache Tomcat 10.1 |
+| Version control | Git, GitHub |
 
+## Screenshots
 
-\## ✨ Key Features
+| Services | Special Offers |
+| --- | --- |
+| ![Services](screenshots/services.png) | ![Offers](screenshots/offers.png) |
+| **About** | **Customer Feedback** |
+| ![About](screenshots/about.png) | ![Feedback](screenshots/feedback.png) |
+| **Login** | **Customer Appointments** |
+| ![Login](screenshots/login.png) | ![Customer appointments](screenshots/customer-appointments.png) |
 
+<details>
+<summary>View administrator dashboard</summary>
 
+![Administrator dashboard](screenshots/admin-dashboard.png)
 
-\### Customer Features
+</details>
 
+## Architecture
 
+```text
+Browser (JSP, HTML, CSS, JavaScript)
+                 |
+          Jakarta Servlets
+                 |
+       Java Services and Models
+                 |
+           CSV Data Storage
+```
 
-\- User registration and login
+## Getting Started
 
-\- Browse salon services and special offers
+**Requirements:** JDK 21, Apache Tomcat 10.1 and Git. The Maven Wrapper is included.
 
-\- Online appointment booking
+### 1. Clone the repository
 
-\- View personal appointments
-
-\- Edit appointment notes
-
-\- Cancel appointments
-
-\- Customer feedback and ratings
-
-\- User profile management
-
-
-
-\### Administrator Features
-
-
-
-\- Administrator authentication
-
-\- Customer appointment management
-
-\- Service and offer management
-
-\- Customer record management
-
-\- Search and filter appointments
-
-\- Appointment report export options
-
-
-
-\## 🎨 Portfolio Enhancements
-
-
-
-\- Modern luxury salon-inspired user interface
-
-\- Custom beauty and wellness imagery
-
-\- Automatic homepage image slideshow
-
-\- Scroll-based animations
-
-\- Redesigned service and offer cards
-
-\- Improved navigation and footer
-
-\- Redesigned customer feedback section
-
-\- Custom branding and favicon
-
-\- Configurable data storage location
-
-\- Sanitized demonstration data
-
-\- Maven build and Apache Tomcat deployment
-
-\- Manual end-to-end functionality testing
-
-
-
-\## 🛠️ Technology Stack
-
-
-
-| Technology | Purpose |
-
-|------------|---------|
-
-| Java 21 | Backend development |
-
-| Jakarta Servlets | Request processing |
-
-| JSP | Dynamic web pages |
-
-| HTML5 | Website structure |
-
-| CSS3 | Styling and animations |
-
-| JavaScript | Client-side functionality |
-
-| AJAX | Asynchronous communication |
-
-| Bootstrap | UI components |
-
-| OpenCSV | CSV data management |
-
-| Maven | Build and dependency management |
-
-| Apache Tomcat 10.1 | Application server |
-
-| Git \& GitHub | Version control |
-
-
-
-\## 🏗️ Application Architecture
-
-
-
-Browser
-
-&#x20;   ↓
-
-JSP / HTML / CSS / JavaScript
-
-&#x20;   ↓
-
-Jakarta Servlets
-
-&#x20;   ↓
-
-Java Service and Model Classes
-
-&#x20;   ↓
-
-CSV-based Data Storage
-
-
-
-\## 📁 Project Structure
-
-
-
-\- `src/main/java` — Java backend source code
-
-\- `src/main/webapp` — Frontend resources and JSP pages
-
-\- `demo-data` — Fictional demonstration records
-
-\- `dataFile` — Local runtime data (Git ignored)
-
-\- `pom.xml` — Maven configuration
-
-\- `.gitignore` — Version control exclusions
-
-
-
-\## 🚀 Getting Started
-
-
-
-\### Prerequisites
-
-
-
-\- Java JDK 21
-
-\- Apache Tomcat 10.1
-
-\- Git
-
-
-
-The Maven Wrapper is included in the project.
-
-
-
-\### 1. Clone the Repository
-
-
-
-```bash
-
+```powershell
 git clone https://github.com/ManjaliMalewana/PrettyTouch-Salon-Management-System.git
-
 cd PrettyTouch-Salon-Management-System
-
 ```
 
+### 2. Initialize local demo data
 
-
-\### 2. Prepare the Demo Database
-
-
-
-For Windows PowerShell:
-
-
+On a fresh clone, in Windows PowerShell:
 
 ```powershell
-
-New-Item -ItemType Directory -Path ".\\dataFile" -Force
-
-Copy-Item ".\\demo-data\\\*.csv" ".\\dataFile"
-
-$env:PRETTYTOUCH\_DATA\_PATH = (Resolve-Path ".\\dataFile").Path
-
+New-Item -ItemType Directory -Path ".\dataFile" -Force
+Copy-Item ".\demo-data\*.csv" ".\dataFile"
+$env:PRETTYTOUCH_DATA_PATH = (Resolve-Path ".\dataFile").Path
 ```
 
+The `dataFile` directory is excluded from Git. Do not overwrite existing runtime records when initializing data.
 
-
-\### 3. Build the Application
-
-
+### 3. Build and deploy
 
 ```powershell
-
-.\\mvnw.cmd clean package
-
+.\mvnw.cmd clean package
 ```
 
+Set `JAVA_HOME` and `CATALINA_HOME` to your local installations. With a dedicated Tomcat instance stopped and configured for port 8080, copy the WAR and start Tomcat from the same terminal so it inherits the data path:
 
+```powershell
+Copy-Item ".\target\PrettyTouch-1.0-SNAPSHOT.war" "$env:CATALINA_HOME\webapps\PrettyTouch.war"
+& "$env:CATALINA_HOME\bin\startup.bat"
+```
 
-\### 4. Deploy to Apache Tomcat
+Open [http://localhost:8080/PrettyTouch/](http://localhost:8080/PrettyTouch/). Use your configured port if different.
 
-
-
-Copy the generated WAR file to the Tomcat webapps directory and name it `PrettyTouch.war`.
-
-
-
-Start Tomcat from the environment where the database path has been configured.
-
-
-
-\### 5. Access the Application
-
-
-
-Open:
-
-
-
-http://localhost:8080/PrettyTouch/
-
-
-
-\## 🔑 Demo Accounts
-
-
+### Demo accounts
 
 | Role | Username | Password |
+| --- | --- | --- |
+| Administrator | `demo_admin` | `DemoAdmin123!` |
+| Customer | `demo_customer` | `DemoUser123!` |
 
-|------|----------|----------|
+These fictional credentials are intended only for local demonstration.
 
-| Administrator | demo\_admin | DemoAdmin123! |
+## Manual Testing
 
-| Customer | demo\_customer | DemoUser123! |
+| Workflow | Result |
+| --- | --- |
+| Maven build and Tomcat deployment | Passed |
+| Customer authentication | Passed |
+| Appointment booking and CSV persistence | Passed |
+| Administrator login and appointment viewing | Passed |
 
+Automated tests and comprehensive security testing have not been completed.
 
+## Future Improvements
 
-These fictional credentials are provided for local demonstration purposes only.
+- Relational database integration and secure password hashing
+- Input validation and automated testing
+- CI/CD, Docker containerization and cloud deployment
 
+## Credits
 
+Originally developed as an academic OOP group project at **SLIIT**. Credit belongs to the original team for the initial application. This portfolio edition showcases my subsequent UI modernization, configuration, debugging, deployment and testing, with AI-assisted development support.
 
-\## ✅ Manual Testing
+**Portfolio maintainer:** [Manjali Malewana](https://github.com/ManjaliMalewana) — IT Undergraduate, SLIIT.
 
-
-
-The following workflows were demonstrated successfully:
-
-
-
-\- Maven application build
-
-\- Apache Tomcat deployment
-
-\- Customer authentication
-
-\- Appointment booking
-
-\- CSV data persistence
-
-\- Administrator authentication
-
-\- Administrator appointment viewing
-
-
-
-\## 📚 Learning Outcomes
-
-
-
-\- Object-Oriented Programming
-
-\- Java web application development
-
-\- Frontend UI modernization
-
-\- File-based data persistence
-
-\- Application debugging
-
-\- Externalized configuration
-
-\- Maven build management
-
-\- Apache Tomcat deployment
-
-\- Git and GitHub version control
-
-\- Manual functional testing
-
-
-
-\## 🔮 Future Improvements
-
-
-
-\- Database integration using MySQL
-
-\- Secure password hashing
-
-\- Automated unit and integration testing
-
-\- Improved input validation
-
-\- CI/CD pipeline integration
-
-\- Docker containerization
-
-\- Cloud deployment
-
-
-
-\## 👩‍💻 Portfolio Maintainer
-
-
-
-\*\*Manjali Malewana\*\*
-
-
-
-IT Undergraduate — Sri Lanka Institute of Information Technology (SLIIT)
-
-
-
-GitHub: https://github.com/ManjaliMalewana
-
-
-
-\## 🤝 Acknowledgements
-
-
-
-PrettyTouch was originally developed as an academic group project at SLIIT.
-
-
-
-Credit belongs to all original team members for their contributions to the initial application.
-
-
-
-This portfolio version showcases my subsequent modernization, configuration, debugging, deployment and testing work, with AI-assisted development support.
-
-
-
-\## ⚠️ Disclaimer
-
-
-
-This application is intended for educational and portfolio demonstration purposes.
-
-
-
-It uses CSV-based storage and demonstration credentials. It is not intended for production use without further security, data storage and testing improvements.
-
-
-
-
-## 📸 Application Screenshots
-
-### Homepage
-![PrettyTouch Homepage](screenshots/homepage.png)
-
-### About PrettyTouch
-![About PrettyTouch](screenshots/about.png)
-
-### Salon Services
-![Salon Services](screenshots/services.png)
-
-### Special Offers
-![Special Offers](screenshots/offers.png)
-
-### Customer Feedback
-![Customer Feedback](screenshots/feedback.png)
-
-### Login Interface
-![Login Interface](screenshots/login.png)
-
-### Customer Appointment Management
-![Customer Appointments](screenshots/customer-appointments.png)
-
-### Administrator Dashboard
-![Administrator Dashboard](screenshots/admin-dashboard.png)
-
+> Educational demonstration only. CSV storage and demonstration credentials are not suitable for production use.
