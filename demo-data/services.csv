@@ -1,0 +1,16 @@
+﻿"id","createdBy","createdAt","status","type","serviceName","description","printPrice","realPrice","imageUrl","isOffer"
+"1","1","2026-12-05T10:00:00","1","service","Hair Styling","Professional haircuts and personalized styling.","0.0","2500.0","/PrettyTouch/images/hair-styling.jpg","0"
+"2","1","2026-12-05T10:00:00","1","service","Hair Colouring","Expert colouring highlights and balayage.","0.0","10000.0","/PrettyTouch/images/hair-colouring.jpg","0"
+"3","1","2026-12-05T10:00:00","1","service","Facial Treatments","Rejuvenating treatments for radiant skin.","0.0","5000.0","/PrettyTouch/images/facial.jpg","0"
+"4","1","2026-12-05T10:00:00","1","offer","Bridal Package","Professional makeup and hair styling
+Manicure and pedicure
+Bridal consultation","35000.0","25000.0","/PrettyTouch/images/bridal.jpg","1"
+"5","1","2026-12-05T10:00:00","1","offer","Spa Day","Relaxing body massage
+Rejuvenating facial
+Personalized wellness care","20000.0","10000.0","/PrettyTouch/images/spa.jpg","1"
+"8","1","2026-12-05T10:00:00","1","service","Manicure & Pedicure","Elegant nail care and professional treatments.","0.0","5000.0","/PrettyTouch/images/nails.jpg","0"
+"9","1","2026-12-05T10:00:00","1","service","Professional Makeup","Personalized makeup for every special occasion.","0.0","2500.0","/PrettyTouch/images/makeup.jpg","0"
+"10","1","2026-12-05T10:00:00","1","service","Bridal Dressing","Luxury bridal styling and dressing services.","0.0","300000.0","/PrettyTouch/images/bridal-dressing.jpg","0"
+"11","1","2026-12-05T10:00:00","1","offer","Hair Day","Professional hair treatment
+Personalized styling
+Hair care consultation","25000.0","15000.0","/PrettyTouch/images/hair-day.jpg","1"
