@@ -59,6 +59,61 @@ PrettyTouch simplifies salon appointment booking and service management through 
 |Build and runtime|Maven Wrapper, Apache Tomcat 10.1|
 |Version control|Git, GitHub|
 
+## UI Transformation - Before & After
+
+The following comparisons demonstrate the visual improvements made to the original academic group project during its portfolio modernization.
+
+### Homepage Redesign
+
+<table>
+<tr>
+<th>Before - Original UI</th>
+<th>After - Redesigned UI</th>
+</tr>
+<tr>
+<td><img src="screenshots/before-homepage.png" width="400" alt="Original Homepage"></td>
+<td><img src="screenshots/homepage.png" width="400" alt="Redesigned Homepage"></td>
+</tr>
+</table>
+
+### Service Catalogue Redesign
+
+<table>
+<tr>
+<th>Before - Original UI</th>
+<th>After - Redesigned UI</th>
+</tr>
+<tr>
+<td><img src="screenshots/before-services.png" width="400" alt="Original Services"></td>
+<td><img src="screenshots/services.png" width="400" alt="Redesigned Services"></td>
+</tr>
+</table>
+
+### Login Interface Redesign
+
+<table>
+<tr>
+<th>Before - Original UI</th>
+<th>After - Redesigned UI</th>
+</tr>
+<tr>
+<td><img src="screenshots/before-login.png" width="400" alt="Original Login"></td>
+<td><img src="screenshots/login.png" width="400" alt="Redesigned Login"></td>
+</tr>
+</table>
+
+### Key Design Improvements
+
+- Modern luxury-inspired visual identity
+- Improved navigation and page layouts
+- Customized beauty and wellness imagery
+- Redesigned service and offer cards
+- Interactive slideshows and scroll animations
+- Improved typography and visual consistency
+
+---
+
+
 ## Screenshots
 
 <table>
