@@ -61,20 +61,37 @@ PrettyTouch simplifies salon appointment booking and service management through 
 
 ## Screenshots
 
-|Services|Special Offers|
-|-|-|
-|!\[Services](screenshots/services.png)|!\[Offers](screenshots/offers.png)|
-|**About**|**Customer Feedback**|
-|!\[About](screenshots/about.png)|!\[Feedback](screenshots/feedback.png)|
-|**Login**|**Customer Appointments**|
-|!\[Login](screenshots/login.png)|!\[Customer appointments](screenshots/customer-appointments.png)|
+<table>
+  <tr>
+    <th>Salon Services</th>
+    <th>Special Offers</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/services.png" width="400" alt="Services"></td>
+    <td><img src="screenshots/offers.png" width="400" alt="Offers"></td>
+  </tr>
+  <tr>
+    <th>About PrettyTouch</th>
+    <th>Customer Feedback</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/about.png" width="400" alt="About"></td>
+    <td><img src="screenshots/feedback.png" width="400" alt="Feedback"></td>
+  </tr>
+  <tr>
+    <th>Login Interface</th>
+    <th>Customer Appointments</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/login.png" width="400" alt="Login"></td>
+    <td><img src="screenshots/customer-appointments.png" width="400" alt="Appointments"></td>
+  </tr>
+</table>
 
-<details>
-<summary>View administrator dashboard</summary>
+### Administrator Dashboard
 
-!\[Administrator dashboard](screenshots/admin-dashboard.png)
+<img src="screenshots/admin-dashboard.png" alt="Administrator Dashboard">
 
-</details>
 
 ## Architecture
 
