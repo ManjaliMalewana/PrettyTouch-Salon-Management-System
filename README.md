@@ -144,53 +144,25 @@ Automated tests and comprehensive security testing have not been completed.
 * Input validation and automated testing
 * CI/CD, Docker containerization and cloud deployment
 
-## Credits
+## Credits & Acknowledgements
 
+Originally developed as an academic OOP group project at **Sri Lanka Institute of Information Technology (SLIIT)**.
 
-
-\## 🤝 Credits \& Acknowledgements
-
-
-
-PrettyTouch was originally developed as an academic Object-Oriented Programming (OOP) group project at \*\*Sri Lanka Institute of Information Technology (SLIIT)\*\*.
-
-
-
-\### Original Development Team
-
-
+### Original Development Team
 
 | Member | Name |
-
-|:------:|------|
-
+| :---: | :--- |
 | 01 | Malewana G.I.D.M |
-
 | 02 | Herath H.M.V.P |
-
 | 03 | Wijesinghe Y.A.H.D |
-
 | 04 | Liyanage J.A.K |
 
+### Portfolio Enhancement & Maintenance
 
+**Manjali Malewana** — IT Undergraduate, SLIIT.
 
-\### Portfolio Enhancement \& Maintenance
+This portfolio edition highlights my subsequent UI modernization, application debugging, externalized configuration, deployment and functional testing, with AI-assisted development support.
 
+---
 
-
-\[Manjali Malewana](https://github.com/ManjaliMalewana) — IT Undergraduate, SLIIT.
-
-
-
-This portfolio edition showcases my subsequent contributions, including UI modernization, application debugging, configurable data storage, demo data preparation, deployment and functional testing, with AI-assisted development support.
-
-
-
-Special thanks to all original team members for their collaboration and contributions to the initial application.
-
-
-
-> Educational and portfolio demonstration purposes only. CSV storage and demonstration credentials are not suitable for production use.
-
-
-
+> Educational demonstration only. CSV storage and demonstration credentials are not suitable for production use.
