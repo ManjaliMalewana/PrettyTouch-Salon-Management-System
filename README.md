@@ -1,22 +1,30 @@
-<div align="center">
+<h1 align="center">🌸 PrettyTouch</h1>
 
-# 🌸 PrettyTouch
+<h3 align="center">Salon Management System</h3>
 
-### Salon Management System
+<p align="center">
+  A modern beauty and wellness web application built with Java.
+</p>
 
-**A modern beauty and wellness web application built with Java.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-B07219?style=flat-square" alt="Java">
+  <img src="https://img.shields.io/badge/Jakarta-Servlets-5764C6?style=flat-square" alt="Jakarta">
+  <img src="https://img.shields.io/badge/Maven-Build-C71A36?style=flat-square" alt="Maven">
+  <img src="https://img.shields.io/badge/Tomcat-10.1-F8DC75?style=flat-square" alt="Tomcat">
+  <img src="https://img.shields.io/badge/Status-Academic%20Demo-A65D75?style=flat-square" alt="Status">
+</p>
 
-!\[Java](https://img.shields.io/badge/Java-21-B07219?style=flat-square)
-!\[Jakarta](https://img.shields.io/badge/Jakarta-Servlets-5764C6?style=flat-square)
-!\[Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=flat-square)
-!\[Tomcat](https://img.shields.io/badge/Tomcat-10.1-F8DC75?style=flat-square)
-!\[Status](https://img.shields.io/badge/Status-Academic%20Demo-A65D75?style=flat-square)
+<p align="center">
+  <a href="#overview">Overview</a> |
+  <a href="#features">Features</a> |
+  <a href="#screenshots">Screenshots</a> |
+  <a href="#getting-started">Getting Started</a>
+</p>
 
-[Overview](#overview) · [Features](#features) · [Screenshots](#screenshots) · [Getting Started](#getting-started)
+<p align="center">
+  <img src="screenshots/homepage.png" alt="PrettyTouch Homepage" width="100%">
+</p>
 
-</div>
-
-!\[PrettyTouch homepage](screenshots/homepage.png)
 
 ## Overview
 
